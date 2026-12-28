@@ -34,9 +34,9 @@ jobs:
         id: changesets
         uses: changesets/action@v2.1.0
         with:
-          commit: 'chore: bump version'
-          title: 'chore: bump version'
-          publish: pnpm run publish
-          version: pnpm run version
+          commit-message: 'chore: bump version'
+          pr-title: 'chore: bump version'
+          publish-script: pnpm run publish
+          version-script: pnpm run version
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
